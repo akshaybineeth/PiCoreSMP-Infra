@@ -1,0 +1,16 @@
+# PiCoreSMP - Sanitized Production Configuration (ARM64 Optimized)
+difficulty=easy
+gamemode=survival
+max-players=20
+view-distance=6
+simulation-distance=4
+max-world-size=4500
+online-mode=false
+white-list=false
+enable-rcon=false
+enable-query=false
+server-ip=
+server-port=25565
+sync-chunk-writes=false
+network-compression-threshold=256
+motd=PiCoreSMP - Hybrid ARM64 Survival Network
